@@ -53,6 +53,7 @@ This repository provides a comprehensive directory of **LLM Firewalls**, **Guard
 | **[Lasso Security](https://lasso.security/)** | Comprehensive guardrails and threat detection. | $39/mo (Std) | **Free trials** | **$70M** (Valuation) |
 | **[Bifrost (Maxim AI)](https://www.getmaxim.ai/)** | High-performance AI gateway with virtual keys. | Free + Paid | **Free Tier** | **$8M** (Valuation) |
 | **[WhyLabs LLM Security](https://whylabs.ai/)** | Observability-first security platform. | $50/mo per model | **Free Account** | **Undisclosed** |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | Freemium | Freemium | - |
 
 ---
 
