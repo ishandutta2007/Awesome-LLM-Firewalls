@@ -1,4 +1,4 @@
-# 🛡️ Awesome LLM Firewalls & Guardrails
+ # 🛡️ Awesome LLM Firewalls & Guardrails
 
 <p align="center">
   <img src="banner.svg" alt="Awesome LLM Firewalls Banner" width="800">
@@ -83,6 +83,9 @@ This repository provides a comprehensive directory of **LLM Firewalls**, **Guard
 
 - **[Rebuff](https://github.com/protectai/rebuff)** [![GitHub stars](https://img.shields.io/github/stars/protectai/rebuff?style=social&color=white)](https://github.com/protectai/rebuff/stargazers) 🥊  
   Multi-layer prompt injection detection and defense framework.
+
+- **[bloodwall](https://github.com/yanstd888/bloodwall)** ![GitHub stars](https://img.shields.io/github/stars/yanstd888/bloodwall?style=social) 🩸
+  Local firewall between a coding agent and the model: secret redaction in tool output, credential guard, MCP scan with hash pins.
 
 ### ➕ Additional Strong Open-Source Options
 
